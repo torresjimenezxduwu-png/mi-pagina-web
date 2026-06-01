@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe5b4; /* melón */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Título */
+h1 {
+    background-color: #d2691e; /* marrón */
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Tarjetas de productos */
+.producto {
+    background-color: #fff3e0; /* melón claro */
+    width: 250px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border: 2px solid #ffa500; /* naranja */
+    transition: transform 0.2s;
+}
+
+/* Animación */
+.producto:hover {
+    transform: scale(1.05);
+}
+
+/* Botón */
+button {
+    background-color: #ff8c00; /* naranja */
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Hover botón */
+button:hover {
+    background-color: #d2691e; /* marrón */
+}
